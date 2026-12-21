@@ -120,3 +120,4 @@ http://localhost:5000/api
 The frontend provides a simple and user-friendly interface for accessing women's support information. It allows public users to explore resources and enables administrators to manage information securely.
 
 A MERN Stack-based Women Support & Awareness Portal that provides information about women's rights, government schemes, helplines, and support organizations with secure admin management.
+A secure and user-friendly platform built with React.js, Node.js, Express.js, and MongoDB to support women's awareness, safety, and empowerment.
